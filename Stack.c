@@ -1,5 +1,5 @@
 #include<stdio.h>
-#include<process.h>
+#include<stdlib.h>
 int top=-1,size=0;
 int push(int a[],int ele)
 {
